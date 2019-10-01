@@ -42,10 +42,10 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_7.png?raw=true">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/pg_intall_7.png">
 </p>
 
 <p align="center">
-  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_8.png?raw=true">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/pg_intall_8.png">
 </p>
 
