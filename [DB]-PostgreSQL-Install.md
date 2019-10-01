@@ -13,17 +13,17 @@
 #### [URL] https://www.postgresql.org/ 
 ※	 PostgreSQL 설치 환경 OS는 Windows 10을 기준으로 작성.
 
-### 1.	PostgreSQL 홈페이지에 이동 및 Download 탭
+#### 1.	PostgreSQL 홈페이지에 이동 및 Download 탭
 <p align="center">
   <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_1.png?raw=true">
 </p>
 
-### 2.	사용자 OS 환경에 맞는 PostgreSQL .exe 설치파일 다운로드.
+#### 2.	사용자 OS 환경에 맞는 PostgreSQL .exe 설치파일 다운로드.
 <p align="center">
   <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_2.png?raw=true">
 </p>
 
-### 3.	다운로드가 완료되면 그림에 나와있는 순서에 따라 설치 진행.
+#### 3.	다운로드가 완료되면 그림에 나와있는 순서에 따라 설치 진행.
 
 <p align="center">
   <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_3.png?raw=true">
