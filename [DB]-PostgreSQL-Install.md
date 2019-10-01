@@ -40,3 +40,12 @@
 <p align="center">
   <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_6.png?raw=true">
 </p>
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_7.png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_8.png?raw=true">
+</p>
+
