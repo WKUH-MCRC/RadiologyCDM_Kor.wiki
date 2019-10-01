@@ -4,13 +4,39 @@
 
 <p align="center">
   <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/postgresql.jpg?raw=true">
-</p>
+</p>  
+
 
 
 # **[PostgreSQL] PostgreSQL Install**
  Radiology CDM 을 사용하기 위해 PostgreSQL 설치해야 합니다. 설치 방법은 다음과 같습니다
- URL 
- http:/blog.travis-ci.com/2013-01-14-new-client/
+#### URL[ https://www.postgresql.org/]( https://www.postgresql.org/)
 ※	 PostgreSQL 설치 환경 OS는 Windows 10을 기준으로 작성.
 
-1.	PostgreSQL 홈페이지에 이동 및 Download 탭
+### 1.	PostgreSQL 홈페이지에 이동 및 Download 탭
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_1.png?raw=true">
+</p>
+
+### 2.	사용자 OS 환경에 맞는 PostgreSQL .exe 설치파일 다운로드.
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_2.png?raw=true">
+</p>
+
+### 3.	다운로드가 완료되면 그림에 나와있는 순서에 따라 설치 진행.
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_3.png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_4.png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_5.png?raw=true">
+</p>
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM/blob/master/image/pg_install_6.png?raw=true">
+</p>
