@@ -7,5 +7,5 @@
 
 
 <p align="center">
-  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/pgAdmin/pg_admin_1.png?raw=true">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/ERD/ERD_1.png">
 </p>
