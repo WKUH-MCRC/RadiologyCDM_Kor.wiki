@@ -30,3 +30,6 @@ PostgreSQL 설치가 완료되면 소프트웨어를 실행하기 전에 테이�
 - Radiology CDM 테이블 생성 및 기초 데이터 입력
 - Radiology CDM Query문을 그림과 같이 Radiology CDM 테이블 생성 및 데이터 입력
 
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/pgAdmin/pg_admin_4.png?raw=true">
+</p>
