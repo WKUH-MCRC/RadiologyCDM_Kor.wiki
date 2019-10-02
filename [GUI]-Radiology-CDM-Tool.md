@@ -37,3 +37,9 @@
   <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/GUI/GUI_3.png?raw=true">
 </p>
 
+## Profile
+* Profile 기능은 데이터 셋이 있는 폴더 경로를 지정합니다. 폴더를 지정하게 되면 경로 지정에 따른 Folder Scan Report 결과를 확인할 수 있습니다
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/GUI/GUI_4.png?raw=true">
+</p>
