@@ -43,3 +43,28 @@
 <p align="center">
   <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/GUI/GUI_4.png?raw=true">
 </p>
+
+## Condition
+* 미리 정의된 Codition 값이 없을 경우 사용자가 직접 Condition을 추가하여 DB에 저장하여 사용할 수 있습니다
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/GUI/GUI_5.png?raw=true">
+</p>
+
+
+## Folder Scan
+* Profile 기능으로 DICOM Dataset을 불러온 경우 사전에 Folder 안에 들어있는 파일들을 스캔할수 있으며 DIOCM  Tag정보에 대해 미리 확인할 수 있습니다.
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/GUI/GUI_6.png?raw=true">
+</p>
+
+## DB Input
+* DB Input 버튼을 클릭하면 Radiology CDM ETL정의서 기반의 Radiology CDM 데이터 셋 변환을 진행 합니다. 
+* DICOM Tag정보는 ETL 정의서에 따라 Radiology CDM 데이터로 변환 및 DB에 저장되며 DICOM File은 지정된 Storage에 저장됩니다.
+* 실시간으로 Progressbar를 통해 진행률을 확인할 수 있으며,, 실시간으로 Report 창으로 통해 예외처리 된 파일을 확인 및 Exception Folder에 저장합니다.
+
+
+<p align="center">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/GUI/GUI_7.png?raw=true">
+</p>
