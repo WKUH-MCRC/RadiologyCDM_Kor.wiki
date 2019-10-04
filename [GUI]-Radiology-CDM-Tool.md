@@ -29,7 +29,7 @@
 </p>
 
 ## Setting - External Environment & NetDrive
- * .ini 파일에 작성된 IP주소에 따라 외부 환경으로 인식이 되면 NetDrive기능을 사용할 수 있으며, Netdrive 환경에서 외부 스토리지에 파일 저장경롤글 변경할 수 있습니다.
+ * .ini 파일에 작성된 IP주소에 따라 외부 환경으로 인식이 되면 NetDrive기능을 사용할 수 있으며, Netdrive 환경에서 외부 스토리지에 파일 저장경로를 변경할 수 있습니다.
 
 
 <p align="center">
