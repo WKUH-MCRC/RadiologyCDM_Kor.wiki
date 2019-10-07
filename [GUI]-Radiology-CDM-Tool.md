@@ -1,5 +1,7 @@
 # Radiology CDM Tool
 - Radiology CDM Tool은 DICOM VIEW, QueryRetrive SCU, DICOM Search 등 3가자의 탭으로 구성되어 있습니다.
+- Radiology CDM Tool을 실행하기전에 DB Table이 구축되어 있어야 합니다.
+
 
 ## DICOM Data Read & Input 
 -	Folder Scan 및 Classification
