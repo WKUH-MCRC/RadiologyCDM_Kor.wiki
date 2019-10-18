@@ -43,11 +43,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/Postgresql/pg_install_7.png?raw=true">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/Postgresql/pg_intall_7.png?raw=true">
 </p>
 
 <p align="center">
-  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/Postgresql/pg_install_8.png?raw=true">
+  <img src="https://github.com/WKUH-MCRC/RadiologyCDM_Kor/blob/master/image/Postgresql/pg_intall_8.png?raw=true">
 </p>  
 
 
